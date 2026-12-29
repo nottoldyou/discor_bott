@@ -1,1 +1,1 @@
-# discor_bott
+# discordbot
